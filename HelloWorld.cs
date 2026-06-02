@@ -1,9 +1,12 @@
 using System;
 
-class Program
+namespace HelloWorld
 {
-    static void Main()
+    static class Program
     {
-        Console.WriteLine("Hello, world!");
+        static void Main()
+        {
+            Console.WriteLine("Hello, world!");
+        }
     }
 }
